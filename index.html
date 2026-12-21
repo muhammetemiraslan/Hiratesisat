@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hira Tesisat | Serik Tesisatçı - Su Tesisatı, Pis Su, HDPE Kaynak</title>
+<meta name="description" content="Hira Tesisat - Serik/Antalya tesisatçı. Temiz su ve pis su tesisatı, batarya, lavabo, klozet montajı, HDPE elektrofüzyon kaynak, koruge hat, kazan dairesi eşanjör bakımı. 0555 013 97 18">
+<meta name="keywords" content="serik tesisatçı, serik su tesisatı, hira tesisat, belek tesisatçı, hdpe kaynak, elektrofüzyon, koruge boru, eşanjör bakımı">
+<meta property="og:title" content="Hira Tesisat | Serik Tesisatçı">
+<meta property="og:description" content="Ev ve endüstriyel tesisat işleriniz için 7/24 ulaşın: 0555 013 97 18">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#0b5ed7;
+  --primary-dark:#083f91;
+  --accent:#ff8a00;
+  --dark:#0f1c2e;
+  --text:#3b4656;
+  --light:#f3f7fc;
+  --white:#fff;
+  --wa:#25d366;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,28,46,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;color:var(--text);line-height:1.65;background:var(--white)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:min(1200px,92%);margin:auto}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer;border:none;font-size:15px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#e67a00;transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#1ebe5b;transform:translateY(-2px)}
+.btn-outline{border:2px solid #fff;color:#fff}
+.btn-outline:hover{background:#fff;color:var(--dark)}
+.section{padding:90px 0}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title span{color:var(--accent);font-weight:600;letter-spacing:2px;font-size:13px;text-transform:uppercase}
+.section-title h2{font-size:clamp(26px,4vw,38px);color:var(--dark);margin-top:6px}
+.section-title p{max-width:640px;margin:10px auto 0}
+svg.ic{width:20px;height:20px;fill:currentColor;flex-shrink:0}
+
+/* TOP BAR */
+.topbar{background:var(--dark);color:#cfd8e3;font-size:14px}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;padding:9px 0;gap:10px;flex-wrap:wrap}
+.topbar a{display:inline-flex;align-items:center;gap:6px;margin-right:18px}
+.topbar a:hover{color:#fff}
+.topbar .ic{width:15px;height:15px}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:100;background:#fff;box-shadow:0 2px 15px rgba(0,0,0,.06)}
+header .container{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--primary),var(--primary-dark));display:grid;place-items:center;color:#fff}
+.logo-icon svg{width:26px;height:26px;fill:#fff}
+.logo-text b{display:block;font-size:22px;color:var(--dark);line-height:1}
+.logo-text small{font-size:12px;color:var(--accent);font-weight:600;letter-spacing:1px}
+nav ul{display:flex;list-style:none;gap:28px;align-items:center}
+nav a{font-weight:500;color:var(--dark);transition:.2s}
+nav a:hover{color:var(--primary)}
+.nav-call{background:var(--primary);color:#fff!important;padding:10px 20px;border-radius:50px}
+.nav-call:hover{background:var(--primary-dark)}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer}
+.menu-toggle span{display:block;width:26px;height:3px;background:var(--dark);margin:5px 0;border-radius:3px;transition:.3s}
+
+/* HERO SLIDER */
+.hero{position:relative;height:clamp(520px,85vh,720px);overflow:hidden;color:#fff}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s;display:flex;align-items:center}
+.slide.active{opacity:1;z-index:1}
+.slide-1{background:linear-gradient(110deg,rgba(8,30,70,.92) 30%,rgba(11,94,215,.55)),radial-gradient(circle at 80% 30%,#3b8cff 0,#0b2d66 60%)}
+.slide-2{background:linear-gradient(110deg,rgba(20,20,30,.92) 30%,rgba(255,138,0,.45)),radial-gradient(circle at 80% 40%,#ff9d2e 0,#2a1a05 65%)}
+.slide .pipes{position:absolute;right:0;top:0;height:100%;width:50%;opacity:.18}
+.slide-content{max-width:650px;position:relative}
+.slide-content .tag{display:inline-block;background:rgba(255,255,255,.15);padding:6px 16px;border-radius:50px;font-size:13px;margin-bottom:18px;backdrop-filter:blur(4px)}
+.slide-content h1,.slide-content h2{font-size:clamp(32px,5.5vw,56px);line-height:1.15;font-weight:800;margin-bottom:18px}
+.slide-content h1 em,.slide-content h2 em{font-style:normal;color:var(--accent)}
+.slide-content p{font-size:17px;opacity:.9;margin-bottom:30px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.dots{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);display:flex;gap:10px;z-index:5}
+.dots button{width:12px;height:12px;border-radius:50%;border:none;background:rgba(255,255,255,.4);cursor:pointer;transition:.3s}
+.dots button.active{background:var(--accent);width:32px;border-radius:10px}
+
+/* INFO STRIP */
+.strip{margin-top:-60px;position:relative;z-index:10}
+.strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.strip-item{background:#fff;padding:26px;border-radius:var(--radius);box-shadow:var(--shadow);display:flex;gap:16px;align-items:center}
+.strip-item .circle{width:56px;height:56px;border-radius:50%;background:var(--light);display:grid;place-items:center;color:var(--primary);flex-shrink:0}
+.strip-item .circle svg{width:26px;height:26px;fill:currentColor}
+.strip-item h4{color:var(--dark);font-size:16px}
+.strip-item p{font-size:14px}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-visual{position:relative;border-radius:20px;background:linear-gradient(135deg,var(--primary),var(--primary-dark));aspect-ratio:4/3.4;display:grid;place-items:center;overflow:hidden}
+.about-visual svg.big{width:60%;fill:rgba(255,255,255,.9)}
+.about-badge{position:absolute;bottom:22px;left:22px;background:#fff;padding:16px 22px;border-radius:12px;box-shadow:var(--shadow)}
+.about-badge b{font-size:28px;color:var(--accent);display:block;line-height:1}
+.about-badge span{font-size:13px;color:var(--dark);font-weight:500}
+.about-text h2{font-size:clamp(26px,3.5vw,36px);color:var(--dark);margin:6px 0 16px;line-height:1.25}
+.about-text>span{color:var(--accent);font-weight:600;letter-spacing:2px;font-size:13px}
+.check-list{list-style:none;margin:22px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check-list li{display:flex;gap:8px;align-items:center;font-weight:500;color:var(--dark);font-size:15px}
+.check-list svg{width:20px;height:20px;fill:var(--primary)}
+
+/* SERVICES */
+.services{background:var(--light)}
+.tabs{display:flex;justify-content:center;gap:12px;margin-bottom:40px;flex-wrap:wrap}
+.tab{padding:11px 24px;border-radius:50px;border:2px solid var(--primary);background:transparent;color:var(--primary);font-weight:600;cursor:pointer;font-family:inherit;transition:.25s}
+.tab.active,.tab:hover{background:var(--primary);color:#fff}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.card{background:#fff;border-radius:var(--radius);padding:32px 26px;box-shadow:0 4px 18px rgba(15,28,46,.06);transition:.3s;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--accent);transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card:hover::after{width:100%}
+.card .card-icon{width:64px;height:64px;border-radius:16px;background:linear-gradient(135deg,var(--primary),var(--primary-dark));display:grid;place-items:center;margin-bottom:20px}
+.card.ind .card-icon{background:linear-gradient(135deg,var(--accent),#d96d00)}
+.card .card-icon svg{width:32px;height:32px;fill:#fff}
+.card h3{color:var(--dark);font-size:19px;margin-bottom:10px}
+.card p{font-size:14.5px;margin-bottom:16px}
+.card a{color:var(--primary);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.card a:hover{gap:10px}
+.card.hide{display:none}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why{text-align:center;padding:34px 22px;border-radius:var(--radius);border:1px solid #e6edf6;transition:.3s}
+.why:hover{border-color:var(--primary);box-shadow:var(--shadow)}
+.why .w-icon{width:70px;height:70px;margin:0 auto 18px;border-radius:50%;background:var(--light);display:grid;place-items:center;color:var(--accent)}
+.why .w-icon svg{width:32px;height:32px;fill:currentColor}
+.why h4{color:var(--dark);margin-bottom:8px}
+.why p{font-size:14px}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,var(--primary-dark),var(--primary));color:#fff;padding:70px 0}
+.cta .container{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{font-size:clamp(24px,3.5vw,34px);line-height:1.3}
+.cta p{opacity:.9;margin-top:6px}
+.cta .hero-btns .btn-primary{font-size:18px}
+
+/* REGIONS */
+.regions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.regions span{background:var(--light);padding:10px 20px;border-radius:50px;font-weight:500;color:var(--dark);display:inline-flex;gap:6px;align-items:center;font-size:15px}
+.regions svg{width:16px;height:16px;fill:var(--accent)}
+
+/* FAQ */
+.faq{background:var(--light)}
+.faq-list{max-width:820px;margin:auto}
+.faq-item{background:#fff;border-radius:12px;margin-bottom:14px;overflow:hidden;box-shadow:0 3px 12px rgba(15,28,46,.05)}
+.faq-q{width:100%;text-align:left;padding:20px 24px;background:none;border:none;font-family:inherit;font-size:16px;font-weight:600;color:var(--dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq-q .plus{font-size:24px;color:var(--primary);transition:.3s;line-height:1}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 24px}
+.faq-a p{padding-bottom:20px;font-size:15px}
+.faq-item.open .plus{transform:rotate(45deg)}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:40px}
+.contact-info{display:flex;flex-direction:column;gap:18px}
+.c-box{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:var(--radius);background:var(--light)}
+.c-box .circle{width:50px;height:50px;border-radius:12px;background:var(--primary);display:grid;place-items:center;flex-shrink:0}
+.c-box .circle svg{width:24px;height:24px;fill:#fff}
+.c-box h4{color:var(--dark);margin-bottom:2px}
+.c-box a:hover{color:var(--primary)}
+.map{border-radius:var(--radius);overflow:hidden;min-height:380px;box-shadow:var(--shadow)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+
+/* FOOTER */
+footer{background:var(--dark);color:#aab6c5;padding:70px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+footer h4{color:#fff;margin-bottom:18px;font-size:17px}
+footer ul{list-style:none}
+footer li{margin-bottom:10px;font-size:14.5px}
+footer li a:hover{color:var(--accent)}
+footer .logo-text b{color:#fff}
+footer .f-about p{margin-top:16px;font-size:14.5px}
+.f-contact li{display:flex;gap:10px;align-items:flex-start}
+.f-contact svg{width:18px;height:18px;fill:var(--accent);margin-top:4px;flex-shrink:0}
+.copy{border-top:1px solid rgba(255,255,255,.08);margin-top:50px;padding:22px 0;text-align:center;font-size:14px}
+
+/* FLOATING */
+.float-btns{position:fixed;right:20px;bottom:20px;display:flex;flex-direction:column;gap:12px;z-index:200}
+.float-btns a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:.25s}
+.float-btns a:hover{transform:scale(1.08)}
+.float-btns svg{width:28px;height:28px;fill:#fff}
+.f-wa{background:var(--wa);animation:pulse 2s infinite}
+.f-call{background:var(--accent)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.to-top{position:fixed;left:20px;bottom:20px;width:46px;height:46px;border-radius:50%;background:var(--primary);color:#fff;border:none;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:200;font-size:20px}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(30px);transition:.7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+}
+@media(max-width:860px){
+  .menu-toggle{display:block}
+  nav{position:fixed;top:0;right:-100%;width:78%;max-width:320px;height:100vh;background:#fff;box-shadow:-5px 0 30px rgba(0,0,0,.15);transition:.35s;padding:90px 30px;z-index:150}
+  nav.open{right:0}
+  nav ul{flex-direction:column;align-items:flex-start;gap:22px}
+  .menu-toggle{z-index:160;position:relative}
+  .menu-toggle.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .menu-toggle.open span:nth-child(2){opacity:0}
+  .menu-toggle.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .strip-grid{grid-template-columns:1fr}
+  .strip{margin-top:-40px}
+  .topbar .hide-m{display:none}
+}
+@media(max-width:560px){
+  .section{padding:70px 0}
+  .why-grid,.footer-grid,.check-list{grid-template-columns:1fr}
+  .hero-btns .btn{width:100%;justify-content:center}
+  .cta .container{text-align:center;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG ICON SPRITE -->
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 12 2.2a9.8 9.8 0 0 1 0 19.6zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.7S5 10.2 5 15a7 7 0 0 0 14 0c0-4.8-7-12.3-7-12.3zM9.5 16.5a.75.75 0 0 1-1.5 0A4 4 0 0 1 12 12.5a.75.75 0 0 1 0 1.5 2.5 2.5 0 0 0-2.5 2.5z"/></symbol>
+  <symbol id="i-pipe" viewBox="0 0 24 24"><path d="M2 6h8a3 3 0 0 1 3 3v6h4V12h-2V9h7v6h-2v3h-9a3 3 0 0 1-3-3V9H2V6zm0-2h2v7H2V4z"/></symbol>
+  <symbol id="i-bath" viewBox="0 0 24 24"><path d="M7 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm13 6V4.8A2.8 2.8 0 0 0 17.2 2c-.7 0-1.4.3-2 .8l-1.3 1.3c-.2-.1-.4-.1-.6-.1-.4 0-.8.1-1.1.3l2.8 2.8c.2-.3.3-.7.3-1.1 0-.2 0-.4-.1-.6l1.3-1.3c.2-.2.5-.3.7-.3.6 0 1 .4 1 1V13H11.5c-.3-.2-.6-.5-.8-.8l-1.4-1.5c-.2-.2-.4-.4-.7-.5-.3-.2-.8-.3-1.2-.3C6.2 10 5 11.2 5 12.6V13H2v6c0 1.1.9 2 2 2 0 .6.4 1 1 1h14c.6 0 1-.4 1-1 1.1 0 2-.9 2-2v-6h-2z"/></symbol>
+  <symbol id="i-toilet" viewBox="0 0 24 24"><path d="M9 22h8v-3.2a6 6 0 0 0 4-5.8H3c0 2.6 1.7 4.9 4 5.7V22h2zM5 2v9h4V2H5zm6 7v2h10V9H11z"/></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24"><path d="M13.5.7s.7 2.6.7 4.7c0 2-1.3 3.6-3.3 3.6S7.4 7.4 7.4 5.4l.1-.4C5.4 7.5 4 10.6 4 14a8 8 0 0 0 16 0C20 8.6 17.4 3.8 13.5.7zM11.7 19c-1.8 0-3.2-1.4-3.2-3.1 0-1.6 1-2.8 2.8-3.1 1.8-.4 3.6-1.2 4.6-2.6.4 1.3.6 2.6.6 4 0 2.6-2.1 4.8-4.8 4.8z"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M2 22V10l6 3V9l6 3V4h3l1 8h4v10H2zm4-4h2v-2H6v2zm5 0h2v-2h-2v2zm5 0h2v-2h-2v2z"/></symbol>
+  <symbol id="i-weld" viewBox="0 0 24 24"><path d="M7 2v2h1v14a4 4 0 0 0 8 0V4h1V2H7zm7 16a2 2 0 0 1-4 0v-2h4v2zm0-4h-4V4h4v10zM3 7l2 1-2 1V7zm18 0v2l-2-1 2-1z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-2 15l-5-5 1.4-1.4 3.6 3.6 7.6-7.6L19 8l-9 9z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5l-9-4zm-2 16l-4-4 1.4-1.4 2.6 2.6 6.6-6.6L18 9l-8 8z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M21.4 11.6l-9-9C12.1 2.2 11.6 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .6.2 1.1.6 1.4l9 9c.4.4.9.6 1.4.6s1-.2 1.4-.6l7-7c.4-.4.6-.9.6-1.4s-.2-1-.6-1.4zM5.5 7C4.7 7 4 6.3 4 5.5S4.7 4 5.5 4 7 4.7 7 5.5 6.3 7 5.5 7z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 17.3l6.2 3.7-1.6-7L22 9.2l-7.2-.6L12 2 9.2 8.6 2 9.2 7.4 14l-1.6 7z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 4l-1.4 1.4 5.6 5.6H4v2h12.2l-5.6 5.6L12 20l8-8z"/></symbol>
+</svg>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div>
+      <a href="tel:+905550139718"><svg class="ic"><use href="#i-phone"/></svg>0555 013 97 18</a>
+      <a href="#iletisim" class="hide-m"><svg class="ic"><use href="#i-pin"/></svg>Merkez, Serik / Antalya</a>
+    </div>
+    <div>
+      <a href="#" class="hide-m"><svg class="ic"><use href="#i-clock"/></svg>Acil durumlar için her zaman ulaşın</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <a href="#" class="logo">
+      <div class="logo-icon"><svg><use href="#i-wrench"/></svg></div>
+      <div class="logo-text"><b>Hira Tesisat</b><small>SERİK TESİSATÇI</small></div>
+    </a>
+    <nav id="nav">
+      <ul>
+        <li><a href="#anasayfa">Ana Sayfa</a></li>
+        <li><a href="#hakkimizda">Hakkımızda</a></li>
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#sss">S.S.S.</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+        <li><a href="tel:+905550139718" class="nav-call">Hemen Ara</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="anasayfa">
+  <div class="slide slide-1 active">
+    <svg class="pipes" viewBox="0 0 400 600" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"><path d="M60 0v200h180v400M300 0v120h80"/><circle cx="240" cy="200" r="30" stroke-width="10"/><circle cx="60" cy="200" r="30" stroke-width="10"/></svg>
+    <div class="container">
+      <div class="slide-content">
+        <span class="tag">Serik / Antalya</span>
+        <h1>Serik'te Güvenilir <em>Tesisat</em> Çözümleri</h1>
+        <p>Temiz su ve pis su tesisatı, batarya, lavabo, klozet montajı ve her türlü arıza tamiri. Hızlı, temiz ve garantili işçilik.</p>
+        <div class="hero-btns">
+          <a href="#hizmetler" class="btn btn-primary">Hizmetlerimiz <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a href="https://wa.me/905550139718?text=Merhaba%2C%20tesisat%20hizmeti%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-wa"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="slide slide-2">
+    <svg class="pipes" viewBox="0 0 400 600" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round"><path d="M40 100h320M40 300h320M200 100v400"/><rect x="170" y="270" width="60" height="60" stroke-width="10"/></svg>
+    <div class="container">
+      <div class="slide-content">
+        <span class="tag">Endüstriyel Tesisat</span>
+        <h2>Büyük İşletmeler İçin <em>HDPE</em> &amp; Altyapı</h2>
+        <p>HDPE boru elektrofüzyon kaynağı, koruge hat çekimi, pis su altyapısı ve kazan dairesi eşanjör bakımları.</p>
+        <div class="hero-btns">
+          <a href="tel:+905550139718" class="btn btn-primary"><svg class="ic"><use href="#i-phone"/></svg>Hemen Ara</a>
+          <a href="#hizmetler" class="btn btn-outline" data-filter="ind">Endüstriyel Hizmetler</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="dots"><button class="active" aria-label="Slayt 1"></button><button aria-label="Slayt 2"></button></div>
+</section>
+
+<!-- INFO STRIP -->
+<div class="strip">
+  <div class="container strip-grid">
+    <a href="tel:+905550139718" class="strip-item reveal">
+      <div class="circle"><svg><use href="#i-phone"/></svg></div>
+      <div><h4>Hemen Arayın</h4><p>0555 013 97 18</p></div>
+    </a>
+    <div class="strip-item reveal">
+      <div class="circle"><svg><use href="#i-bolt"/></svg></div>
+      <div><h4>Hızlı Servis</h4><p>Serik içi kısa sürede adresinizdeyiz</p></div>
+    </div>
+    <a href="#iletisim" class="strip-item reveal">
+      <div class="circle"><svg><use href="#i-pin"/></svg></div>
+      <div><h4>Adres</h4><p>Merkez, 2167. Sk. Serik/Antalya</p></div>
+    </a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="hakkimizda">
+  <div class="container about-grid">
+    <div class="about-visual reveal">
+      <svg class="big"><use href="#i-wrench"/></svg>
+      <div class="about-badge">
+        <b>5,0 <svg style="width:22px;height:22px;fill:#fbbc04;display:inline;vertical-align:-2px"><use href="#i-star"/></svg></b>
+        <span>Google müşteri puanı</span>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <span>HAKKIMIZDA</span>
+      <h2>Evden fabrikaya, her ölçekte tesisat işi</h2>
+      <p>Hira Tesisat olarak Serik ve çevresinde konut, iş yeri ve endüstriyel tesislere tesisat hizmeti veriyoruz. Küçük bir musluk arızasından büyük işletmelerin HDPE altyapı hatlarına kadar her işi aynı özenle, temiz ve zamanında teslim ediyoruz.</p>
+      <ul class="check-list">
+        <li><svg><use href="#i-check"/></svg>Temiz ve düzenli işçilik</li>
+        <li><svg><use href="#i-check"/></svg>Uygun fiyat</li>
+        <li><svg><use href="#i-check"/></svg>Kaliteli malzeme</li>
+        <li><svg><use href="#i-check"/></svg>Acil arıza müdahalesi</li>
+        <li><svg><use href="#i-check"/></svg>Konut &amp; endüstriyel</li>
+        <li><svg><use href="#i-check"/></svg>Ücretsiz keşif</li>
+      </ul>
+      <a href="tel:+905550139718" class="btn btn-primary"><svg class="ic"><use href="#i-phone"/></svg>0555 013 97 18</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="hizmetler">
+  <div class="container">
+    <div class="section-title reveal">
+      <span>HİZMETLERİMİZ</span>
+      <h2>Neler Yapıyoruz?</h2>
+      <p>Ev ve iş yerlerinden büyük endüstriyel tesislere kadar tüm tesisat ihtiyaçlarınız için yanınızdayız.</p>
+    </div>
+    <div class="tabs">
+      <button class="tab active" data-filter="all">Tümü</button>
+      <button class="tab" data-filter="home">Ev &amp; İş Yeri</button>
+      <button class="tab" data-filter="ind">Endüstriyel</button>
+    </div>
+    <div class="services-grid" id="servicesGrid">
+      <div class="card reveal" data-cat="home">
+        <div class="card-icon"><svg><use href="#i-drop"/></svg></div>
+        <h3>Temiz Su Tesisatı</h3>
+        <p>Yeni bina ve tadilatlarda temiz su tesisatı çekimi, hat yenileme ve kaçak onarımı.</p>
+        <a href="https://wa.me/905550139718?text=Temiz%20su%20tesisat%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="card reveal" data-cat="home">
+        <div class="card-icon"><svg><use href="#i-pipe"/></svg></div>
+        <h3>Pis Su Tesisatı</h3>
+        <p>Pis su hattı çekimi, gider tesisatı yenileme, tıkanıklık ve koku sorunlarına kalıcı çözüm.</p>
+        <a href="https://wa.me/905550139718?text=Pis%20su%20tesisat%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="card reveal" data-cat="home">
+        <div class="card-icon"><svg><use href="#i-bath"/></svg></div>
+        <h3>Batarya &amp; Lavabo Montajı</h3>
+        <p>Mutfak ve banyo bataryası, lavabo, eviye ve duş seti montajı ile değişimi.</p>
+        <a href="https://wa.me/905550139718?text=Batarya%20ve%20lavabo%20montaj%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="card reveal" data-cat="home">
+        <div class="card-icon"><svg><use href="#i-toilet"/></svg></div>
+        <h3>Klozet &amp; Pisuvar Montajı</h3>
+        <p>Klozet, gömme rezervuar ve pisuvar montajı; sızdıran ve arızalı ürünlerin tamiri.</p>
+        <a href="https://wa.me/905550139718?text=Klozet%20ve%20pisuvar%20montaj%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="card reveal" data-cat="home">
+        <div class="card-icon"><svg><use href="#i-wrench"/></svg></div>
+        <h3>Tamir &amp; Tadilat</h3>
+        <p>Banyo ve mutfak tadilatlarında komple tesisat yenileme, her türlü arıza ve tamir işi.</p>
+        <a href="https://wa.me/905550139718?text=Tesisat%20tamir%20ve%20tadilat%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="card ind reveal" data-cat="ind">
+        <div class="card-icon"><svg><use href="#i-weld"/></svg></div>
+        <h3>HDPE Elektrofüzyon Kaynak</h3>
+        <p>Endüstriyel tesislerde HDPE boru hatlarının elektrofüzyon kaynağı ile sızdırmaz birleştirilmesi.</p>
+        <a href="https://wa.me/905550139718?text=HDPE%20elektrof%C3%BCzyon%20kaynak%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="card ind reveal" data-cat="ind">
+        <div class="card-icon"><svg><use href="#i-pipe"/></svg></div>
+        <h3>Koruge Hat Çekimi</h3>
+        <p>Büyük işletmeler ve sanayi alanları için koruge boru ile yağmur ve atık su hattı döşeme.</p>
+        <a href="https://wa.me/905550139718?text=Koruge%20hat%20%C3%A7ekimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="card ind reveal" data-cat="ind">
+        <div class="card-icon"><svg><use href="#i-factory"/></svg></div>
+        <h3>Pis Su Altyapısı</h3>
+        <p>Tesis ve işletmelerin pis su altyapı projelerinin uygulanması, bağlantı ve rögar işleri.</p>
+        <a href="https://wa.me/905550139718?text=Pis%20su%20altyap%C4%B1s%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="card ind reveal" data-cat="ind">
+        <div class="card-icon"><svg><use href="#i-fire"/></svg></div>
+        <h3>Kazan Dairesi &amp; Eşanjör</h3>
+        <p>Kazan dairelerinde eşanjör bakımı ve temizliği, hat patlakları ve her türlü arıza tamiri.</p>
+        <a href="https://wa.me/905550139718?text=Kazan%20dairesi%20ve%20e%C5%9Fanj%C3%B6r%20bak%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section">
+  <div class="container">
+    <div class="section-title reveal">
+      <span>NEDEN HİRA TESİSAT?</span>
+      <h2>İşimizi Sağlam Yapıyoruz</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why reveal"><div class="w-icon"><svg><use href="#i-bolt"/></svg></div><h4>Hızlı Müdahale</h4><p>Su kaçağı ve hat patlağında beklemeden adresinize geliyoruz.</p></div>
+      <div class="why reveal"><div class="w-icon"><svg><use href="#i-shield"/></svg></div><h4>Garantili İşçilik</h4><p>Yaptığımız işin arkasında duruyoruz.</p></div>
+      <div class="why reveal"><div class="w-icon"><svg><use href="#i-tag"/></svg></div><h4>Uygun Fiyat</h4><p>İş öncesi net fiyat, sürpriz masraf yok.</p></div>
+      <div class="why reveal"><div class="w-icon"><svg><use href="#i-factory"/></svg></div><h4>Endüstriyel Tecrübe</h4><p>HDPE kaynak, koruge ve kazan dairesi işlerinde deneyim.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <div>
+      <h2>Tesisatınızda bir sorun mu var?</h2>
+      <p>Hemen arayın ya da WhatsApp'tan fotoğraf gönderin, hızlıca dönüş yapalım.</p>
+    </div>
+    <div class="hero-btns">
+      <a href="tel:+905550139718" class="btn btn-primary"><svg class="ic"><use href="#i-phone"/></svg>0555 013 97 18</a>
+      <a href="https://wa.me/905550139718" target="_blank" rel="noopener" class="btn btn-wa"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- REGIONS -->
+<section class="section">
+  <div class="container">
+    <div class="section-title reveal">
+      <span>HİZMET BÖLGELERİ</span>
+      <h2>Serik ve Çevresine Hizmet</h2>
+    </div>
+    <div class="regions reveal">
+      <span><svg><use href="#i-pin"/></svg>Serik Merkez</span>
+      <span><svg><use href="#i-pin"/></svg>Belek</span>
+      <span><svg><use href="#i-pin"/></svg>Kadriye</span>
+      <span><svg><use href="#i-pin"/></svg>Boğazkent</span>
+      <span><svg><use href="#i-pin"/></svg>Gebiz</span>
+      <span><svg><use href="#i-pin"/></svg>Aksu</span>
+      <span><svg><use href="#i-pin"/></svg>Antalya ve çevresi</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq" id="sss">
+  <div class="container">
+    <div class="section-title reveal">
+      <span>S.S.S.</span>
+      <h2>Sıkça Sorulan Sorular</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q">Hangi bölgelere hizmet veriyorsunuz?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Serik merkez başta olmak üzere Belek, Kadriye, Boğazkent ve çevresine hizmet veriyoruz. Endüstriyel işler için Antalya genelinde çalışıyoruz.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Keşif ücretli mi?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Serik içinde keşif ücretsizdir. İşi yerinde görüp net fiyat veriyoruz.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Acil su kaçağı ve hat patlağına geliyor musunuz?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Evet. Hat patlağı ve su kaçağı gibi acil durumlarda bizi arayın, en kısa sürede adresinize gelelim. Bu arada ana vanayı kapatmanızı öneririz.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Endüstriyel işletmelere hangi hizmetleri veriyorsunuz?<span class="plus">+</span></button>
+        <div class="faq-a"><p>HDPE boru elektrofüzyon kaynağı, koruge hat çekimi, pis su altyapısı, kazan dairesi eşanjör bakımları ve hat arızalarının tamiri.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Malzemeyi siz mi getiriyorsunuz?<span class="plus">+</span></button>
+        <div class="faq-a"><p>İsterseniz kaliteli malzemeyi biz temin ediyoruz, isterseniz kendi aldığınız ürünün montajını yapıyoruz.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="iletisim">
+  <div class="container">
+    <div class="section-title reveal">
+      <span>İLETİŞİM</span>
+      <h2>Bize Ulaşın</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="c-box"><div class="circle"><svg><use href="#i-phone"/></svg></div><div><h4>Telefon</h4><a href="tel:+905550139718">0555 013 97 18</a></div></div>
+        <div class="c-box"><div class="circle" style="background:var(--wa)"><svg><use href="#i-wa"/></svg></div><div><h4>WhatsApp</h4><a href="https://wa.me/905550139718" target="_blank" rel="noopener">Mesaj gönderin</a></div></div>
+        <div class="c-box"><div class="circle"><svg><use href="#i-pin"/></svg></div><div><h4>Adres</h4><p>Merkez, 2167. Sk., 07500 Serik/Antalya</p></div></div>
+        <div class="c-box"><div class="circle"><svg><use href="#i-clock"/></svg></div><div><h4>Çalışma Saatleri</h4><p>Her gün · Acil durumlarda arayabilirsiniz</p></div></div>
+      </div>
+      <div class="map reveal">
+        <iframe src="https://maps.google.com/maps?q=Hira%20Tesisat%2C%202167.%20Sk.%2C%20Serik%2C%20Antalya&z=15&output=embed" loading="lazy" title="Hira Tesisat konum" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-grid">
+    <div class="f-about">
+      <a href="#" class="logo">
+        <div class="logo-icon"><svg><use href="#i-wrench"/></svg></div>
+        <div class="logo-text"><b>Hira Tesisat</b><small>SERİK TESİSATÇI</small></div>
+      </a>
+      <p>Serik'te konut, iş yeri ve endüstriyel tesislere temiz su, pis su ve altyapı tesisatı hizmeti.</p>
+    </div>
+    <div>
+      <h4>Hızlı Linkler</h4>
+      <ul>
+        <li><a href="#anasayfa">Ana Sayfa</a></li>
+        <li><a href="#hakkimizda">Hakkımızda</a></li>
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#sss">S.S.S.</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Hizmetler</h4>
+      <ul>
+        <li><a href="#hizmetler">Su Tesisatı</a></li>
+        <li><a href="#hizmetler">Pis Su Tesisatı</a></li>
+        <li><a href="#hizmetler">HDPE Kaynak</a></li>
+        <li><a href="#hizmetler">Koruge Hat</a></li>
+        <li><a href="#hizmetler">Eşanjör Bakımı</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>İletişim</h4>
+      <ul class="f-contact">
+        <li><svg><use href="#i-phone"/></svg><a href="tel:+905550139718">0555 013 97 18</a></li>
+        <li><svg><use href="#i-wa"/></svg><a href="https://wa.me/905550139718" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><svg><use href="#i-pin"/></svg>Merkez, 2167. Sk., 07500 Serik/Antalya</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">© <span id="year"></span> Hira Tesisat · Tüm hakları saklıdır.</div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-btns">
+  <a href="https://wa.me/905550139718?text=Merhaba%2C%20tesisat%20hizmeti%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="f-wa" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+  <a href="tel:+905550139718" class="f-call" aria-label="Ara"><svg><use href="#i-phone"/></svg></a>
+</div>
+<button class="to-top" id="toTop" aria-label="Yukarı">↑</button>
+
+<script>
+// Mobile menu
+const menuToggle = document.getElementById('menuToggle');
+const nav = document.getElementById('nav');
+menuToggle.addEventListener('click', () => {
+  nav.classList.toggle('open');
+  menuToggle.classList.toggle('open');
+});
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menuToggle.classList.remove('open');
+}));
+
+// Hero slider
+const slides = document.querySelectorAll('.slide');
+const dots = document.querySelectorAll('.dots button');
+let currentSlide = 0;
+let sliderTimer;
+function showSlide(index) {
+  slides[currentSlide].classList.remove('active');
+  dots[currentSlide].classList.remove('active');
+  currentSlide = index;
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+function startSlider() {
+  sliderTimer = setInterval(() => showSlide((currentSlide + 1) % slides.length), 6000);
+}
+dots.forEach((dot, i) => dot.addEventListener('click', () => {
+  clearInterval(sliderTimer);
+  showSlide(i);
+  startSlider();
+}));
+startSlider();
+
+// Service filter
+const tabs = document.querySelectorAll('.tab');
+const cards = document.querySelectorAll('#servicesGrid .card');
+function filterServices(filter) {
+  tabs.forEach(t => t.classList.toggle('active', t.dataset.filter === filter));
+  cards.forEach(card => {
+    const visible = filter === 'all' || card.dataset.cat === filter;
+    card.classList.toggle('hide', !visible);
+    if (visible) card.classList.add('visible');
+  });
+}
+tabs.forEach(tab => tab.addEventListener('click', () => filterServices(tab.dataset.filter)));
+document.querySelectorAll('a[data-filter]').forEach(link =>
+  link.addEventListener('click', () => filterServices(link.dataset.filter))
+);
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item => {
+  const question = item.querySelector('.faq-q');
+  const answer = item.querySelector('.faq-a');
+  question.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(other => {
+      other.classList.remove('open');
+      other.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  });
+});
+
+// Scroll reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Back to top
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 500));
+toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
