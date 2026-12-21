@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hira Tesisat | Serik Tesisatçı - Su Tesisatı, Pis Su, HDPE Kaynak</title>
-<meta name="description" content="Hira Tesisat - Serik/Antalya tesisatçı. Temiz su ve pis su tesisatı, batarya, lavabo, klozet montajı, HDPE elektrofüzyon kaynak, koruge hat, kazan dairesi eşanjör bakımı. 0555 013 97 18">
-<meta name="keywords" content="serik tesisatçı, serik su tesisatı, hira tesisat, belek tesisatçı, hdpe kaynak, elektrofüzyon, koruge boru, eşanjör bakımı">
-<meta property="og:title" content="Hira Tesisat | Serik Tesisatçı">
-<meta property="og:description" content="Ev ve endüstriyel tesisat işleriniz için 7/24 ulaşın: 0555 013 97 18">
+<meta name="description" content="Hira Tesisat - Serik/Antalya tesisatçı. 0555 013 97 18">
+<meta name="keywords" content="serik tesisatçı, serik su tesisatı, hira tesisat, belek tesisatçı, plumber serik, plumber belek, сантехник серик, сантехник белек">
+<meta property="og:title" content="Hira Tesisat | Serik">
+<meta property="og:description" content="0555 013 97 18">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --primary:#0b5ed7;
@@ -25,7 +25,7 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Poppins',sans-serif;color:var(--text);line-height:1.65;background:var(--white)}
+body{font-family:'Montserrat',sans-serif;color:var(--text);line-height:1.65;background:var(--white)}
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
 .container{width:min(1200px,92%);margin:auto}
@@ -219,6 +219,18 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
   .hero-btns .btn{width:100%;justify-content:center}
   .cta .container{text-align:center;justify-content:center}
 }
+
+/* LANGUAGE SWITCH */
+.logo-text small{display:block;line-height:1.3;margin-top:3px}
+@media(max-width:560px){.logo-text small{font-size:10px;letter-spacing:.5px}}
+.topbar-note{display:inline-flex;align-items:center;gap:6px}
+.header-right{display:flex;align-items:center;gap:14px}
+.lang-switch{display:flex;background:var(--light);border-radius:50px;padding:4px;gap:2px}
+.lang-switch button{border:none;background:transparent;font-family:inherit;font-weight:600;font-size:13px;color:var(--dark);padding:6px 11px;border-radius:50px;cursor:pointer;transition:.2s}
+.lang-switch button.active{background:var(--primary);color:#fff}
+.lang-switch button:hover:not(.active){color:var(--primary)}
+@media(min-width:861px){header nav{margin-left:auto;margin-right:22px}}
+@media(max-width:400px){.logo-text b{font-size:18px}.lang-switch button{padding:5px 8px;font-size:12px}}
 </style>
 </head>
 <body>
@@ -250,10 +262,10 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
   <div class="container">
     <div>
       <a href="tel:+905550139718"><svg class="ic"><use href="#i-phone"/></svg>0555 013 97 18</a>
-      <a href="#iletisim" class="hide-m"><svg class="ic"><use href="#i-pin"/></svg>Merkez, Serik / Antalya</a>
+      <a href="#iletisim" class="hide-m"><svg class="ic"><use href="#i-pin"/></svg><span data-i18n="top.addr">Merkez, Serik / Antalya</span></a>
     </div>
     <div>
-      <a href="#" class="hide-m"><svg class="ic"><use href="#i-clock"/></svg>Acil durumlar için her zaman ulaşın</a>
+      <span class="hide-m topbar-note"><svg class="ic"><use href="#i-clock"/></svg><span data-i18n="top.emergency">Acil durumlar için her zaman ulaşın</span></span>
     </div>
   </div>
 </div>
@@ -263,19 +275,26 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
   <div class="container">
     <a href="#" class="logo">
       <div class="logo-icon"><svg><use href="#i-wrench"/></svg></div>
-      <div class="logo-text"><b>Hira Tesisat</b><small>SERİK TESİSATÇI</small></div>
+      <div class="logo-text"><b>Hira Tesisat</b><small data-i18n="logo.sub">SERİK TESİSATÇI</small></div>
     </a>
     <nav id="nav">
       <ul>
-        <li><a href="#anasayfa">Ana Sayfa</a></li>
-        <li><a href="#hakkimizda">Hakkımızda</a></li>
-        <li><a href="#hizmetler">Hizmetler</a></li>
-        <li><a href="#sss">S.S.S.</a></li>
-        <li><a href="#iletisim">İletişim</a></li>
-        <li><a href="tel:+905550139718" class="nav-call">Hemen Ara</a></li>
+        <li><a href="#anasayfa" data-i18n="nav.home">Ana Sayfa</a></li>
+        <li><a href="#hakkimizda" data-i18n="nav.about">Hakkımızda</a></li>
+        <li><a href="#hizmetler" data-i18n="nav.services">Hizmetler</a></li>
+        <li><a href="#sss" data-i18n="nav.faq">S.S.S.</a></li>
+        <li><a href="#iletisim" data-i18n="nav.contact">İletişim</a></li>
+        <li><a href="tel:+905550139718" class="nav-call" data-i18n="nav.call">Hemen Ara</a></li>
       </ul>
     </nav>
-    <button class="menu-toggle" id="menuToggle" aria-label="Menü"><span></span><span></span><span></span></button>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="tr" class="active">TR</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="ru">RU</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
@@ -285,12 +304,12 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
     <svg class="pipes" viewBox="0 0 400 600" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"><path d="M60 0v200h180v400M300 0v120h80"/><circle cx="240" cy="200" r="30" stroke-width="10"/><circle cx="60" cy="200" r="30" stroke-width="10"/></svg>
     <div class="container">
       <div class="slide-content">
-        <span class="tag">Serik / Antalya</span>
-        <h1>Serik'te Güvenilir <em>Tesisat</em> Çözümleri</h1>
-        <p>Temiz su ve pis su tesisatı, batarya, lavabo, klozet montajı ve her türlü arıza tamiri. Hızlı, temiz ve garantili işçilik.</p>
+        <span class="tag" data-i18n="hero1.tag">Serik / Antalya</span>
+        <h1 data-i18n-html="hero1.title">Serik'te Güvenilir <em>Tesisat</em> Çözümleri</h1>
+        <p data-i18n="hero1.text">Temiz su ve pis su tesisatı, batarya, lavabo, klozet montajı ve her türlü arıza tamiri. Hızlı, temiz ve garantili işçilik.</p>
         <div class="hero-btns">
-          <a href="#hizmetler" class="btn btn-primary">Hizmetlerimiz <svg class="ic"><use href="#i-arrow"/></svg></a>
-          <a href="https://wa.me/905550139718?text=Merhaba%2C%20tesisat%20hizmeti%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-wa"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
+          <a href="#hizmetler" class="btn btn-primary"><span data-i18n="hero.btnServices">Hizmetlerimiz</span> <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-wa wa-link"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
         </div>
       </div>
     </div>
@@ -299,17 +318,17 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
     <svg class="pipes" viewBox="0 0 400 600" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round"><path d="M40 100h320M40 300h320M200 100v400"/><rect x="170" y="270" width="60" height="60" stroke-width="10"/></svg>
     <div class="container">
       <div class="slide-content">
-        <span class="tag">Endüstriyel Tesisat</span>
-        <h2>Büyük İşletmeler İçin <em>HDPE</em> &amp; Altyapı</h2>
-        <p>HDPE boru elektrofüzyon kaynağı, koruge hat çekimi, pis su altyapısı ve kazan dairesi eşanjör bakımları.</p>
+        <span class="tag" data-i18n="hero2.tag">Endüstriyel Tesisat</span>
+        <h2 data-i18n-html="hero2.title">Büyük İşletmeler İçin <em>HDPE</em> &amp; Altyapı</h2>
+        <p data-i18n="hero2.text">HDPE boru elektrofüzyon kaynağı, koruge hat çekimi, pis su altyapısı ve kazan dairesi eşanjör bakımları.</p>
         <div class="hero-btns">
-          <a href="tel:+905550139718" class="btn btn-primary"><svg class="ic"><use href="#i-phone"/></svg>Hemen Ara</a>
-          <a href="#hizmetler" class="btn btn-outline" data-filter="ind">Endüstriyel Hizmetler</a>
+          <a href="tel:+905550139718" class="btn btn-primary"><svg class="ic"><use href="#i-phone"/></svg><span data-i18n="btn.callNow">Hemen Ara</span></a>
+          <a href="#hizmetler" class="btn btn-outline" data-filter="ind" data-i18n="hero2.btnInd">Endüstriyel Hizmetler</a>
         </div>
       </div>
     </div>
   </div>
-  <div class="dots"><button class="active" aria-label="Slayt 1"></button><button aria-label="Slayt 2"></button></div>
+  <div class="dots"><button class="active" aria-label="1"></button><button aria-label="2"></button></div>
 </section>
 
 <!-- INFO STRIP -->
@@ -317,15 +336,15 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
   <div class="container strip-grid">
     <a href="tel:+905550139718" class="strip-item reveal">
       <div class="circle"><svg><use href="#i-phone"/></svg></div>
-      <div><h4>Hemen Arayın</h4><p>0555 013 97 18</p></div>
+      <div><h4 data-i18n="strip.callT">Hemen Arayın</h4><p>0555 013 97 18</p></div>
     </a>
     <div class="strip-item reveal">
       <div class="circle"><svg><use href="#i-bolt"/></svg></div>
-      <div><h4>Hızlı Servis</h4><p>Serik içi kısa sürede adresinizdeyiz</p></div>
+      <div><h4 data-i18n="strip.fastT">Hızlı Servis</h4><p data-i18n="strip.fastD">Serik içi kısa sürede adresinizdeyiz</p></div>
     </div>
     <a href="#iletisim" class="strip-item reveal">
       <div class="circle"><svg><use href="#i-pin"/></svg></div>
-      <div><h4>Adres</h4><p>Merkez, 2167. Sk. Serik/Antalya</p></div>
+      <div><h4 data-i18n="strip.addrT">Adres</h4><p>Merkez, 2167. Sk. Serik/Antalya</p></div>
     </a>
   </div>
 </div>
@@ -337,20 +356,20 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
       <svg class="big"><use href="#i-wrench"/></svg>
       <div class="about-badge">
         <b>5,0 <svg style="width:22px;height:22px;fill:#fbbc04;display:inline;vertical-align:-2px"><use href="#i-star"/></svg></b>
-        <span>Google müşteri puanı</span>
+        <span data-i18n="about.badge">Google müşteri puanı</span>
       </div>
     </div>
     <div class="about-text reveal">
-      <span>HAKKIMIZDA</span>
-      <h2>Evden fabrikaya, her ölçekte tesisat işi</h2>
-      <p>Hira Tesisat olarak Serik ve çevresinde konut, iş yeri ve endüstriyel tesislere tesisat hizmeti veriyoruz. Küçük bir musluk arızasından büyük işletmelerin HDPE altyapı hatlarına kadar her işi aynı özenle, temiz ve zamanında teslim ediyoruz.</p>
+      <span data-i18n="about.tag">HAKKIMIZDA</span>
+      <h2 data-i18n="about.title">Evden fabrikaya, her ölçekte tesisat işi</h2>
+      <p data-i18n="about.text">Hira Tesisat olarak Serik ve çevresinde konut, iş yeri ve endüstriyel tesislere tesisat hizmeti veriyoruz. Küçük bir musluk arızasından büyük işletmelerin HDPE altyapı hatlarına kadar her işi aynı özenle, temiz ve zamanında teslim ediyoruz.</p>
       <ul class="check-list">
-        <li><svg><use href="#i-check"/></svg>Temiz ve düzenli işçilik</li>
-        <li><svg><use href="#i-check"/></svg>Uygun fiyat</li>
-        <li><svg><use href="#i-check"/></svg>Kaliteli malzeme</li>
-        <li><svg><use href="#i-check"/></svg>Acil arıza müdahalesi</li>
-        <li><svg><use href="#i-check"/></svg>Konut &amp; endüstriyel</li>
-        <li><svg><use href="#i-check"/></svg>Ücretsiz keşif</li>
+        <li><svg><use href="#i-check"/></svg><span data-i18n="about.c1">Temiz ve düzenli işçilik</span></li>
+        <li><svg><use href="#i-check"/></svg><span data-i18n="about.c2">Uygun fiyat</span></li>
+        <li><svg><use href="#i-check"/></svg><span data-i18n="about.c3">Kaliteli malzeme</span></li>
+        <li><svg><use href="#i-check"/></svg><span data-i18n="about.c4">Acil arıza müdahalesi</span></li>
+        <li><svg><use href="#i-check"/></svg><span data-i18n="about.c5">Konut &amp; endüstriyel</span></li>
+        <li><svg><use href="#i-check"/></svg><span data-i18n="about.c6">Ücretsiz keşif</span></li>
       </ul>
       <a href="tel:+905550139718" class="btn btn-primary"><svg class="ic"><use href="#i-phone"/></svg>0555 013 97 18</a>
     </div>
@@ -361,71 +380,16 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
 <section class="section services" id="hizmetler">
   <div class="container">
     <div class="section-title reveal">
-      <span>HİZMETLERİMİZ</span>
-      <h2>Neler Yapıyoruz?</h2>
-      <p>Ev ve iş yerlerinden büyük endüstriyel tesislere kadar tüm tesisat ihtiyaçlarınız için yanınızdayız.</p>
+      <span data-i18n="srv.tag">HİZMETLERİMİZ</span>
+      <h2 data-i18n="srv.title">Neler Yapıyoruz?</h2>
+      <p data-i18n="srv.text">Ev ve iş yerlerinden büyük endüstriyel tesislere kadar tüm tesisat ihtiyaçlarınız için yanınızdayız.</p>
     </div>
     <div class="tabs">
-      <button class="tab active" data-filter="all">Tümü</button>
-      <button class="tab" data-filter="home">Ev &amp; İş Yeri</button>
-      <button class="tab" data-filter="ind">Endüstriyel</button>
+      <button class="tab active" data-filter="all" data-i18n="tab.all">Tümü</button>
+      <button class="tab" data-filter="home" data-i18n="tab.home">Ev &amp; İş Yeri</button>
+      <button class="tab" data-filter="ind" data-i18n="tab.ind">Endüstriyel</button>
     </div>
-    <div class="services-grid" id="servicesGrid">
-      <div class="card reveal" data-cat="home">
-        <div class="card-icon"><svg><use href="#i-drop"/></svg></div>
-        <h3>Temiz Su Tesisatı</h3>
-        <p>Yeni bina ve tadilatlarda temiz su tesisatı çekimi, hat yenileme ve kaçak onarımı.</p>
-        <a href="https://wa.me/905550139718?text=Temiz%20su%20tesisat%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="card reveal" data-cat="home">
-        <div class="card-icon"><svg><use href="#i-pipe"/></svg></div>
-        <h3>Pis Su Tesisatı</h3>
-        <p>Pis su hattı çekimi, gider tesisatı yenileme, tıkanıklık ve koku sorunlarına kalıcı çözüm.</p>
-        <a href="https://wa.me/905550139718?text=Pis%20su%20tesisat%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="card reveal" data-cat="home">
-        <div class="card-icon"><svg><use href="#i-bath"/></svg></div>
-        <h3>Batarya &amp; Lavabo Montajı</h3>
-        <p>Mutfak ve banyo bataryası, lavabo, eviye ve duş seti montajı ile değişimi.</p>
-        <a href="https://wa.me/905550139718?text=Batarya%20ve%20lavabo%20montaj%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="card reveal" data-cat="home">
-        <div class="card-icon"><svg><use href="#i-toilet"/></svg></div>
-        <h3>Klozet &amp; Pisuvar Montajı</h3>
-        <p>Klozet, gömme rezervuar ve pisuvar montajı; sızdıran ve arızalı ürünlerin tamiri.</p>
-        <a href="https://wa.me/905550139718?text=Klozet%20ve%20pisuvar%20montaj%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="card reveal" data-cat="home">
-        <div class="card-icon"><svg><use href="#i-wrench"/></svg></div>
-        <h3>Tamir &amp; Tadilat</h3>
-        <p>Banyo ve mutfak tadilatlarında komple tesisat yenileme, her türlü arıza ve tamir işi.</p>
-        <a href="https://wa.me/905550139718?text=Tesisat%20tamir%20ve%20tadilat%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="card ind reveal" data-cat="ind">
-        <div class="card-icon"><svg><use href="#i-weld"/></svg></div>
-        <h3>HDPE Elektrofüzyon Kaynak</h3>
-        <p>Endüstriyel tesislerde HDPE boru hatlarının elektrofüzyon kaynağı ile sızdırmaz birleştirilmesi.</p>
-        <a href="https://wa.me/905550139718?text=HDPE%20elektrof%C3%BCzyon%20kaynak%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="card ind reveal" data-cat="ind">
-        <div class="card-icon"><svg><use href="#i-pipe"/></svg></div>
-        <h3>Koruge Hat Çekimi</h3>
-        <p>Büyük işletmeler ve sanayi alanları için koruge boru ile yağmur ve atık su hattı döşeme.</p>
-        <a href="https://wa.me/905550139718?text=Koruge%20hat%20%C3%A7ekimi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="card ind reveal" data-cat="ind">
-        <div class="card-icon"><svg><use href="#i-factory"/></svg></div>
-        <h3>Pis Su Altyapısı</h3>
-        <p>Tesis ve işletmelerin pis su altyapı projelerinin uygulanması, bağlantı ve rögar işleri.</p>
-        <a href="https://wa.me/905550139718?text=Pis%20su%20altyap%C4%B1s%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="card ind reveal" data-cat="ind">
-        <div class="card-icon"><svg><use href="#i-fire"/></svg></div>
-        <h3>Kazan Dairesi &amp; Eşanjör</h3>
-        <p>Kazan dairelerinde eşanjör bakımı ve temizliği, hat patlakları ve her türlü arıza tamiri.</p>
-        <a href="https://wa.me/905550139718?text=Kazan%20dairesi%20ve%20e%C5%9Fanj%C3%B6r%20bak%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
-      </div>
-    </div>
+    <div class="services-grid" id="servicesGrid"></div>
   </div>
 </section>
 
@@ -433,14 +397,14 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
 <section class="section">
   <div class="container">
     <div class="section-title reveal">
-      <span>NEDEN HİRA TESİSAT?</span>
-      <h2>İşimizi Sağlam Yapıyoruz</h2>
+      <span data-i18n="why.tag">NEDEN HİRA TESİSAT?</span>
+      <h2 data-i18n="why.title">İşimizi Sağlam Yapıyoruz</h2>
     </div>
     <div class="why-grid">
-      <div class="why reveal"><div class="w-icon"><svg><use href="#i-bolt"/></svg></div><h4>Hızlı Müdahale</h4><p>Su kaçağı ve hat patlağında beklemeden adresinize geliyoruz.</p></div>
-      <div class="why reveal"><div class="w-icon"><svg><use href="#i-shield"/></svg></div><h4>Garantili İşçilik</h4><p>Yaptığımız işin arkasında duruyoruz.</p></div>
-      <div class="why reveal"><div class="w-icon"><svg><use href="#i-tag"/></svg></div><h4>Uygun Fiyat</h4><p>İş öncesi net fiyat, sürpriz masraf yok.</p></div>
-      <div class="why reveal"><div class="w-icon"><svg><use href="#i-factory"/></svg></div><h4>Endüstriyel Tecrübe</h4><p>HDPE kaynak, koruge ve kazan dairesi işlerinde deneyim.</p></div>
+      <div class="why reveal"><div class="w-icon"><svg><use href="#i-bolt"/></svg></div><h4 data-i18n="why.w1t">Hızlı Müdahale</h4><p data-i18n="why.w1d">Su kaçağı ve hat patlağında beklemeden adresinize geliyoruz.</p></div>
+      <div class="why reveal"><div class="w-icon"><svg><use href="#i-shield"/></svg></div><h4 data-i18n="why.w2t">Garantili İşçilik</h4><p data-i18n="why.w2d">Yaptığımız işin arkasında duruyoruz.</p></div>
+      <div class="why reveal"><div class="w-icon"><svg><use href="#i-tag"/></svg></div><h4 data-i18n="why.w3t">Uygun Fiyat</h4><p data-i18n="why.w3d">İş öncesi net fiyat, sürpriz masraf yok.</p></div>
+      <div class="why reveal"><div class="w-icon"><svg><use href="#i-factory"/></svg></div><h4 data-i18n="why.w4t">Endüstriyel Tecrübe</h4><p data-i18n="why.w4d">HDPE kaynak, koruge ve kazan dairesi işlerinde deneyim.</p></div>
     </div>
   </div>
 </section>
@@ -449,12 +413,12 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
 <section class="cta">
   <div class="container">
     <div>
-      <h2>Tesisatınızda bir sorun mu var?</h2>
-      <p>Hemen arayın ya da WhatsApp'tan fotoğraf gönderin, hızlıca dönüş yapalım.</p>
+      <h2 data-i18n="cta.title">Tesisatınızda bir sorun mu var?</h2>
+      <p data-i18n="cta.text">Hemen arayın ya da WhatsApp'tan fotoğraf gönderin, hızlıca dönüş yapalım.</p>
     </div>
     <div class="hero-btns">
       <a href="tel:+905550139718" class="btn btn-primary"><svg class="ic"><use href="#i-phone"/></svg>0555 013 97 18</a>
-      <a href="https://wa.me/905550139718" target="_blank" rel="noopener" class="btn btn-wa"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
+      <a href="#" target="_blank" rel="noopener" class="btn btn-wa wa-link"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
     </div>
   </div>
 </section>
@@ -463,17 +427,17 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
 <section class="section">
   <div class="container">
     <div class="section-title reveal">
-      <span>HİZMET BÖLGELERİ</span>
-      <h2>Serik ve Çevresine Hizmet</h2>
+      <span data-i18n="reg.tag">HİZMET BÖLGELERİ</span>
+      <h2 data-i18n="reg.title">Serik ve Çevresine Hizmet</h2>
     </div>
     <div class="regions reveal">
-      <span><svg><use href="#i-pin"/></svg>Serik Merkez</span>
-      <span><svg><use href="#i-pin"/></svg>Belek</span>
-      <span><svg><use href="#i-pin"/></svg>Kadriye</span>
-      <span><svg><use href="#i-pin"/></svg>Boğazkent</span>
-      <span><svg><use href="#i-pin"/></svg>Gebiz</span>
-      <span><svg><use href="#i-pin"/></svg>Aksu</span>
-      <span><svg><use href="#i-pin"/></svg>Antalya ve çevresi</span>
+      <span><svg><use href="#i-pin"/></svg><span data-i18n="reg.r1">Serik Merkez</span></span>
+      <span><svg><use href="#i-pin"/></svg><span data-i18n="reg.r2">Belek</span></span>
+      <span><svg><use href="#i-pin"/></svg><span data-i18n="reg.r3">Kadriye</span></span>
+      <span><svg><use href="#i-pin"/></svg><span data-i18n="reg.r4">Boğazkent</span></span>
+      <span><svg><use href="#i-pin"/></svg><span data-i18n="reg.r5">Gebiz</span></span>
+      <span><svg><use href="#i-pin"/></svg><span data-i18n="reg.r6">Aksu</span></span>
+      <span><svg><use href="#i-pin"/></svg><span data-i18n="reg.r7">Antalya ve çevresi</span></span>
     </div>
   </div>
 </section>
@@ -482,31 +446,10 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
 <section class="section faq" id="sss">
   <div class="container">
     <div class="section-title reveal">
-      <span>S.S.S.</span>
-      <h2>Sıkça Sorulan Sorular</h2>
+      <span data-i18n="faq.tag">S.S.S.</span>
+      <h2 data-i18n="faq.title">Sıkça Sorulan Sorular</h2>
     </div>
-    <div class="faq-list">
-      <div class="faq-item reveal">
-        <button class="faq-q">Hangi bölgelere hizmet veriyorsunuz?<span class="plus">+</span></button>
-        <div class="faq-a"><p>Serik merkez başta olmak üzere Belek, Kadriye, Boğazkent ve çevresine hizmet veriyoruz. Endüstriyel işler için Antalya genelinde çalışıyoruz.</p></div>
-      </div>
-      <div class="faq-item reveal">
-        <button class="faq-q">Keşif ücretli mi?<span class="plus">+</span></button>
-        <div class="faq-a"><p>Serik içinde keşif ücretsizdir. İşi yerinde görüp net fiyat veriyoruz.</p></div>
-      </div>
-      <div class="faq-item reveal">
-        <button class="faq-q">Acil su kaçağı ve hat patlağına geliyor musunuz?<span class="plus">+</span></button>
-        <div class="faq-a"><p>Evet. Hat patlağı ve su kaçağı gibi acil durumlarda bizi arayın, en kısa sürede adresinize gelelim. Bu arada ana vanayı kapatmanızı öneririz.</p></div>
-      </div>
-      <div class="faq-item reveal">
-        <button class="faq-q">Endüstriyel işletmelere hangi hizmetleri veriyorsunuz?<span class="plus">+</span></button>
-        <div class="faq-a"><p>HDPE boru elektrofüzyon kaynağı, koruge hat çekimi, pis su altyapısı, kazan dairesi eşanjör bakımları ve hat arızalarının tamiri.</p></div>
-      </div>
-      <div class="faq-item reveal">
-        <button class="faq-q">Malzemeyi siz mi getiriyorsunuz?<span class="plus">+</span></button>
-        <div class="faq-a"><p>İsterseniz kaliteli malzemeyi biz temin ediyoruz, isterseniz kendi aldığınız ürünün montajını yapıyoruz.</p></div>
-      </div>
-    </div>
+    <div class="faq-list" id="faqList"></div>
   </div>
 </section>
 
@@ -514,18 +457,18 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
 <section class="section" id="iletisim">
   <div class="container">
     <div class="section-title reveal">
-      <span>İLETİŞİM</span>
-      <h2>Bize Ulaşın</h2>
+      <span data-i18n="contact.tag">İLETİŞİM</span>
+      <h2 data-i18n="contact.title">Bize Ulaşın</h2>
     </div>
     <div class="contact-grid">
       <div class="contact-info reveal">
-        <div class="c-box"><div class="circle"><svg><use href="#i-phone"/></svg></div><div><h4>Telefon</h4><a href="tel:+905550139718">0555 013 97 18</a></div></div>
-        <div class="c-box"><div class="circle" style="background:var(--wa)"><svg><use href="#i-wa"/></svg></div><div><h4>WhatsApp</h4><a href="https://wa.me/905550139718" target="_blank" rel="noopener">Mesaj gönderin</a></div></div>
-        <div class="c-box"><div class="circle"><svg><use href="#i-pin"/></svg></div><div><h4>Adres</h4><p>Merkez, 2167. Sk., 07500 Serik/Antalya</p></div></div>
-        <div class="c-box"><div class="circle"><svg><use href="#i-clock"/></svg></div><div><h4>Çalışma Saatleri</h4><p>Her gün · Acil durumlarda arayabilirsiniz</p></div></div>
+        <div class="c-box"><div class="circle"><svg><use href="#i-phone"/></svg></div><div><h4 data-i18n="contact.phone">Telefon</h4><a href="tel:+905550139718">0555 013 97 18</a></div></div>
+        <div class="c-box"><div class="circle" style="background:var(--wa)"><svg><use href="#i-wa"/></svg></div><div><h4>WhatsApp</h4><a href="#" target="_blank" rel="noopener" class="wa-link" data-i18n="contact.waText">Mesaj gönderin</a></div></div>
+        <div class="c-box"><div class="circle"><svg><use href="#i-pin"/></svg></div><div><h4 data-i18n="contact.addr">Adres</h4><p>Merkez, 2167. Sk., 07500 Serik/Antalya</p></div></div>
+        <div class="c-box"><div class="circle"><svg><use href="#i-clock"/></svg></div><div><h4 data-i18n="contact.hours">Çalışma Saatleri</h4><p data-i18n="contact.hoursText">Her gün · Acil durumlarda arayabilirsiniz</p></div></div>
       </div>
       <div class="map reveal">
-        <iframe src="https://maps.google.com/maps?q=Hira%20Tesisat%2C%202167.%20Sk.%2C%20Serik%2C%20Antalya&z=15&output=embed" loading="lazy" title="Hira Tesisat konum" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe src="https://maps.google.com/maps?q=Hira%20Tesisat%2C%202167.%20Sk.%2C%20Serik%2C%20Antalya&z=15&output=embed" loading="lazy" title="Hira Tesisat" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
   </div>
@@ -537,50 +480,331 @@ footer .f-about p{margin-top:16px;font-size:14.5px}
     <div class="f-about">
       <a href="#" class="logo">
         <div class="logo-icon"><svg><use href="#i-wrench"/></svg></div>
-        <div class="logo-text"><b>Hira Tesisat</b><small>SERİK TESİSATÇI</small></div>
+        <div class="logo-text"><b>Hira Tesisat</b><small data-i18n="logo.sub">SERİK TESİSATÇI</small></div>
       </a>
-      <p>Serik'te konut, iş yeri ve endüstriyel tesislere temiz su, pis su ve altyapı tesisatı hizmeti.</p>
+      <p data-i18n="footer.about">Serik'te konut, iş yeri ve endüstriyel tesislere temiz su, pis su ve altyapı tesisatı hizmeti.</p>
     </div>
     <div>
-      <h4>Hızlı Linkler</h4>
+      <h4 data-i18n="footer.quick">Hızlı Linkler</h4>
       <ul>
-        <li><a href="#anasayfa">Ana Sayfa</a></li>
-        <li><a href="#hakkimizda">Hakkımızda</a></li>
-        <li><a href="#hizmetler">Hizmetler</a></li>
-        <li><a href="#sss">S.S.S.</a></li>
-        <li><a href="#iletisim">İletişim</a></li>
+        <li><a href="#anasayfa" data-i18n="nav.home">Ana Sayfa</a></li>
+        <li><a href="#hakkimizda" data-i18n="nav.about">Hakkımızda</a></li>
+        <li><a href="#hizmetler" data-i18n="nav.services">Hizmetler</a></li>
+        <li><a href="#sss" data-i18n="nav.faq">S.S.S.</a></li>
+        <li><a href="#iletisim" data-i18n="nav.contact">İletişim</a></li>
       </ul>
     </div>
     <div>
-      <h4>Hizmetler</h4>
+      <h4 data-i18n="nav.services">Hizmetler</h4>
       <ul>
-        <li><a href="#hizmetler">Su Tesisatı</a></li>
-        <li><a href="#hizmetler">Pis Su Tesisatı</a></li>
-        <li><a href="#hizmetler">HDPE Kaynak</a></li>
-        <li><a href="#hizmetler">Koruge Hat</a></li>
-        <li><a href="#hizmetler">Eşanjör Bakımı</a></li>
+        <li><a href="#hizmetler" data-i18n="footer.s1">Su Tesisatı</a></li>
+        <li><a href="#hizmetler" data-i18n="footer.s2">Pis Su Tesisatı</a></li>
+        <li><a href="#hizmetler" data-i18n="footer.s3">HDPE Kaynak</a></li>
+        <li><a href="#hizmetler" data-i18n="footer.s4">Koruge Hat</a></li>
+        <li><a href="#hizmetler" data-i18n="footer.s5">Eşanjör Bakımı</a></li>
       </ul>
     </div>
     <div>
-      <h4>İletişim</h4>
+      <h4 data-i18n="nav.contact">İletişim</h4>
       <ul class="f-contact">
         <li><svg><use href="#i-phone"/></svg><a href="tel:+905550139718">0555 013 97 18</a></li>
-        <li><svg><use href="#i-wa"/></svg><a href="https://wa.me/905550139718" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><svg><use href="#i-wa"/></svg><a href="#" target="_blank" rel="noopener" class="wa-link">WhatsApp</a></li>
         <li><svg><use href="#i-pin"/></svg>Merkez, 2167. Sk., 07500 Serik/Antalya</li>
       </ul>
     </div>
   </div>
-  <div class="copy">© <span id="year"></span> Hira Tesisat · Tüm hakları saklıdır.</div>
+  <div class="copy">© <span id="year"></span> Hira Tesisat · <span data-i18n="footer.copy">Tüm hakları saklıdır.</span></div>
 </footer>
 
 <!-- FLOATING BUTTONS -->
 <div class="float-btns">
-  <a href="https://wa.me/905550139718?text=Merhaba%2C%20tesisat%20hizmeti%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="f-wa" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
-  <a href="tel:+905550139718" class="f-call" aria-label="Ara"><svg><use href="#i-phone"/></svg></a>
+  <a href="#" target="_blank" rel="noopener" class="f-wa wa-link" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+  <a href="tel:+905550139718" class="f-call" aria-label="Call"><svg><use href="#i-phone"/></svg></a>
 </div>
-<button class="to-top" id="toTop" aria-label="Yukarı">↑</button>
+<button class="to-top" id="toTop" aria-label="Top">↑</button>
 
 <script>
+const PHONE_WA = '905550139718';
+
+const SERVICES = [
+  { key: 's1', cat: 'home', icon: 'i-drop' },
+  { key: 's2', cat: 'home', icon: 'i-pipe' },
+  { key: 's3', cat: 'home', icon: 'i-bath' },
+  { key: 's4', cat: 'home', icon: 'i-toilet' },
+  { key: 's5', cat: 'home', icon: 'i-wrench' },
+  { key: 's6', cat: 'ind', icon: 'i-weld' },
+  { key: 's7', cat: 'ind', icon: 'i-pipe' },
+  { key: 's8', cat: 'ind', icon: 'i-factory' },
+  { key: 's9', cat: 'ind', icon: 'i-fire' }
+];
+const FAQ_COUNT = 5;
+
+const translations = {
+  tr: {
+    'meta.title': 'Hira Tesisat | Serik Tesisatçı - Su Tesisatı, Pis Su, HDPE Kaynak',
+    'meta.desc': 'Hira Tesisat - Serik/Antalya tesisatçı. Temiz su ve pis su tesisatı, batarya, lavabo, klozet montajı, HDPE elektrofüzyon kaynak, koruge hat, kazan dairesi eşanjör bakımı. 0555 013 97 18',
+    'top.addr': 'Merkez, Serik / Antalya',
+    'top.emergency': 'Acil durumlar için her zaman ulaşın',
+    'logo.sub': 'SERİK TESİSATÇI',
+    'nav.home': 'Ana Sayfa', 'nav.about': 'Hakkımızda', 'nav.services': 'Hizmetler', 'nav.faq': 'S.S.S.', 'nav.contact': 'İletişim', 'nav.call': 'Hemen Ara',
+    'hero1.tag': 'Serik / Antalya',
+    'hero1.title': "Serik'te Güvenilir <em>Tesisat</em> Çözümleri",
+    'hero1.text': 'Temiz su ve pis su tesisatı, batarya, lavabo, klozet montajı ve her türlü arıza tamiri. Hızlı, temiz ve garantili işçilik.',
+    'hero.btnServices': 'Hizmetlerimiz',
+    'hero2.tag': 'Endüstriyel Tesisat',
+    'hero2.title': 'Büyük İşletmeler İçin <em>HDPE</em> &amp; Altyapı',
+    'hero2.text': 'HDPE boru elektrofüzyon kaynağı, koruge hat çekimi, pis su altyapısı ve kazan dairesi eşanjör bakımları.',
+    'btn.callNow': 'Hemen Ara',
+    'hero2.btnInd': 'Endüstriyel Hizmetler',
+    'strip.callT': 'Hemen Arayın', 'strip.fastT': 'Hızlı Servis', 'strip.fastD': 'Serik içi kısa sürede adresinizdeyiz', 'strip.addrT': 'Adres',
+    'about.badge': 'Google müşteri puanı',
+    'about.tag': 'HAKKIMIZDA',
+    'about.title': 'Evden fabrikaya, her ölçekte tesisat işi',
+    'about.text': 'Hira Tesisat olarak Serik ve çevresinde konut, iş yeri ve endüstriyel tesislere tesisat hizmeti veriyoruz. Küçük bir musluk arızasından büyük işletmelerin HDPE altyapı hatlarına kadar her işi aynı özenle, temiz ve zamanında teslim ediyoruz.',
+    'about.c1': 'Temiz ve düzenli işçilik', 'about.c2': 'Uygun fiyat', 'about.c3': 'Kaliteli malzeme', 'about.c4': 'Acil arıza müdahalesi', 'about.c5': 'Konut & endüstriyel', 'about.c6': 'Ücretsiz keşif',
+    'srv.tag': 'HİZMETLERİMİZ', 'srv.title': 'Neler Yapıyoruz?',
+    'srv.text': 'Ev ve iş yerlerinden büyük endüstriyel tesislere kadar tüm tesisat ihtiyaçlarınız için yanınızdayız.',
+    'tab.all': 'Tümü', 'tab.home': 'Ev & İş Yeri', 'tab.ind': 'Endüstriyel',
+    'card.more': 'Bilgi Al',
+    's1.t': 'Temiz Su Tesisatı', 's1.d': 'Yeni bina ve tadilatlarda temiz su tesisatı çekimi, hat yenileme ve kaçak onarımı.',
+    's2.t': 'Pis Su Tesisatı', 's2.d': 'Pis su hattı çekimi, gider tesisatı yenileme, tıkanıklık ve koku sorunlarına kalıcı çözüm.',
+    's3.t': 'Batarya & Lavabo Montajı', 's3.d': 'Mutfak ve banyo bataryası, lavabo, eviye ve duş seti montajı ile değişimi.',
+    's4.t': 'Klozet & Pisuvar Montajı', 's4.d': 'Klozet, gömme rezervuar ve pisuvar montajı; sızdıran ve arızalı ürünlerin tamiri.',
+    's5.t': 'Tamir & Tadilat', 's5.d': 'Banyo ve mutfak tadilatlarında komple tesisat yenileme, her türlü arıza ve tamir işi.',
+    's6.t': 'HDPE Elektrofüzyon Kaynak', 's6.d': 'Endüstriyel tesislerde HDPE boru hatlarının elektrofüzyon kaynağı ile sızdırmaz birleştirilmesi.',
+    's7.t': 'Koruge Hat Çekimi', 's7.d': 'Büyük işletmeler ve sanayi alanları için koruge boru ile yağmur ve atık su hattı döşeme.',
+    's8.t': 'Pis Su Altyapısı', 's8.d': 'Tesis ve işletmelerin pis su altyapı projelerinin uygulanması, bağlantı ve rögar işleri.',
+    's9.t': 'Kazan Dairesi & Eşanjör', 's9.d': 'Kazan dairelerinde eşanjör bakımı ve temizliği, hat patlakları ve her türlü arıza tamiri.',
+    'why.tag': 'NEDEN HİRA TESİSAT?', 'why.title': 'İşimizi Sağlam Yapıyoruz',
+    'why.w1t': 'Hızlı Müdahale', 'why.w1d': 'Su kaçağı ve hat patlağında beklemeden adresinize geliyoruz.',
+    'why.w2t': 'Garantili İşçilik', 'why.w2d': 'Yaptığımız işin arkasında duruyoruz.',
+    'why.w3t': 'Uygun Fiyat', 'why.w3d': 'İş öncesi net fiyat, sürpriz masraf yok.',
+    'why.w4t': 'Endüstriyel Tecrübe', 'why.w4d': 'HDPE kaynak, koruge ve kazan dairesi işlerinde deneyim.',
+    'cta.title': 'Tesisatınızda bir sorun mu var?',
+    'cta.text': "Hemen arayın ya da WhatsApp'tan fotoğraf gönderin, hızlıca dönüş yapalım.",
+    'reg.tag': 'HİZMET BÖLGELERİ', 'reg.title': 'Serik ve Çevresine Hizmet',
+    'reg.r1': 'Serik Merkez', 'reg.r2': 'Belek', 'reg.r3': 'Kadriye', 'reg.r4': 'Boğazkent', 'reg.r5': 'Gebiz', 'reg.r6': 'Aksu', 'reg.r7': 'Antalya ve çevresi',
+    'faq.tag': 'S.S.S.', 'faq.title': 'Sıkça Sorulan Sorular',
+    'faq.q1': 'Hangi bölgelere hizmet veriyorsunuz?', 'faq.a1': 'Serik merkez başta olmak üzere Belek, Kadriye, Boğazkent ve çevresine hizmet veriyoruz. Endüstriyel işler için Antalya genelinde çalışıyoruz.',
+    'faq.q2': 'Keşif ücretli mi?', 'faq.a2': 'Serik içinde keşif ücretsizdir. İşi yerinde görüp net fiyat veriyoruz.',
+    'faq.q3': 'Acil su kaçağı ve hat patlağına geliyor musunuz?', 'faq.a3': 'Evet. Hat patlağı ve su kaçağı gibi acil durumlarda bizi arayın, en kısa sürede adresinize gelelim. Bu arada ana vanayı kapatmanızı öneririz.',
+    'faq.q4': 'Endüstriyel işletmelere hangi hizmetleri veriyorsunuz?', 'faq.a4': 'HDPE boru elektrofüzyon kaynağı, koruge hat çekimi, pis su altyapısı, kazan dairesi eşanjör bakımları ve hat arızalarının tamiri.',
+    'faq.q5': 'Malzemeyi siz mi getiriyorsunuz?', 'faq.a5': 'İsterseniz kaliteli malzemeyi biz temin ediyoruz, isterseniz kendi aldığınız ürünün montajını yapıyoruz.',
+    'contact.tag': 'İLETİŞİM', 'contact.title': 'Bize Ulaşın', 'contact.phone': 'Telefon', 'contact.waText': 'Mesaj gönderin', 'contact.addr': 'Adres',
+    'contact.hours': 'Çalışma Saatleri', 'contact.hoursText': 'Her gün · Acil durumlarda arayabilirsiniz',
+    'footer.about': "Serik'te konut, iş yeri ve endüstriyel tesislere temiz su, pis su ve altyapı tesisatı hizmeti.",
+    'footer.quick': 'Hızlı Linkler',
+    'footer.s1': 'Su Tesisatı', 'footer.s2': 'Pis Su Tesisatı', 'footer.s3': 'HDPE Kaynak', 'footer.s4': 'Koruge Hat', 'footer.s5': 'Eşanjör Bakımı',
+    'footer.copy': 'Tüm hakları saklıdır.',
+    'wa.default': 'Merhaba, tesisat hizmeti hakkında bilgi almak istiyorum.',
+    'wa.service': 'Merhaba, şu hizmet hakkında bilgi almak istiyorum: '
+  },
+  en: {
+    'meta.title': 'Hira Tesisat | Plumber in Serik - Water, Drainage, HDPE Welding',
+    'meta.desc': 'Hira Tesisat - plumber in Serik/Antalya. Water supply and drainage installation, faucet, sink and toilet fitting, HDPE electrofusion welding, corrugated pipelines, boiler room heat exchanger service. +90 555 013 97 18',
+    'top.addr': 'Center, Serik / Antalya',
+    'top.emergency': 'Reach us anytime for emergencies',
+    'logo.sub': 'PLUMBER IN SERIK',
+    'nav.home': 'Home', 'nav.about': 'About', 'nav.services': 'Services', 'nav.faq': 'FAQ', 'nav.contact': 'Contact', 'nav.call': 'Call Now',
+    'hero1.tag': 'Serik / Antalya',
+    'hero1.title': 'Reliable <em>Plumbing</em> Solutions in Serik',
+    'hero1.text': 'Water supply and drainage installation, faucet, sink and toilet fitting, and all kinds of repairs. Fast, clean and guaranteed work.',
+    'hero.btnServices': 'Our Services',
+    'hero2.tag': 'Industrial Plumbing',
+    'hero2.title': '<em>HDPE</em> &amp; Infrastructure for Large Businesses',
+    'hero2.text': 'HDPE pipe electrofusion welding, corrugated pipeline installation, sewage infrastructure and boiler room heat exchanger maintenance.',
+    'btn.callNow': 'Call Now',
+    'hero2.btnInd': 'Industrial Services',
+    'strip.callT': 'Call Us Now', 'strip.fastT': 'Fast Service', 'strip.fastD': 'We reach you quickly anywhere in Serik', 'strip.addrT': 'Address',
+    'about.badge': 'Google customer rating',
+    'about.tag': 'ABOUT US',
+    'about.title': 'From homes to factories, plumbing at every scale',
+    'about.text': 'Hira Tesisat provides plumbing services for homes, businesses and industrial facilities in Serik and the surrounding area. From a small dripping tap to HDPE infrastructure lines for large businesses, we handle every job with the same care, cleanly and on time.',
+    'about.c1': 'Clean, tidy work', 'about.c2': 'Fair prices', 'about.c3': 'Quality materials', 'about.c4': 'Emergency response', 'about.c5': 'Residential & industrial', 'about.c6': 'Free inspection',
+    'srv.tag': 'OUR SERVICES', 'srv.title': 'What We Do',
+    'srv.text': 'From homes and shops to large industrial facilities, we cover all your plumbing needs.',
+    'tab.all': 'All', 'tab.home': 'Home & Business', 'tab.ind': 'Industrial',
+    'card.more': 'Get Info',
+    's1.t': 'Water Supply Installation', 's1.d': 'Clean water pipework for new buildings and renovations, line replacement and leak repair.',
+    's2.t': 'Drainage & Sewage Pipes', 's2.d': 'Sewage line installation, drain pipe renewal, lasting fixes for blockages and odors.',
+    's3.t': 'Faucet & Sink Fitting', 's3.d': 'Installation and replacement of kitchen and bathroom faucets, sinks and shower sets.',
+    's4.t': 'Toilet & Urinal Fitting', 's4.d': 'Toilet, concealed cistern and urinal installation; repair of leaking or faulty units.',
+    's5.t': 'Repair & Renovation', 's5.d': 'Complete pipework renewal for bathroom and kitchen renovations, any kind of repair.',
+    's6.t': 'HDPE Electrofusion Welding', 's6.d': 'Leak-proof joining of HDPE pipelines with electrofusion welding in industrial facilities.',
+    's7.t': 'Corrugated Pipeline Laying', 's7.d': 'Storm water and waste water lines with corrugated pipes for large businesses and industrial sites.',
+    's8.t': 'Sewage Infrastructure', 's8.d': 'Sewage infrastructure works for facilities and businesses, connections and manholes.',
+    's9.t': 'Boiler Room & Heat Exchanger', 's9.d': 'Heat exchanger maintenance and cleaning in boiler rooms, burst pipes and all kinds of repairs.',
+    'why.tag': 'WHY HIRA TESISAT?', 'why.title': 'We Do the Job Right',
+    'why.w1t': 'Fast Response', 'why.w1d': 'For leaks and burst pipes we come to you without delay.',
+    'why.w2t': 'Guaranteed Work', 'why.w2d': 'We stand behind every job we do.',
+    'why.w3t': 'Fair Prices', 'why.w3d': 'A clear price before work starts, no surprise costs.',
+    'why.w4t': 'Industrial Experience', 'why.w4d': 'Experience in HDPE welding, corrugated lines and boiler rooms.',
+    'cta.title': 'Having a plumbing problem?',
+    'cta.text': 'Call us now or send a photo on WhatsApp and we will get back to you quickly.',
+    'reg.tag': 'SERVICE AREAS', 'reg.title': 'Serving Serik and Nearby',
+    'reg.r1': 'Serik Center', 'reg.r2': 'Belek', 'reg.r3': 'Kadriye', 'reg.r4': 'Boğazkent', 'reg.r5': 'Gebiz', 'reg.r6': 'Aksu', 'reg.r7': 'Antalya region',
+    'faq.tag': 'FAQ', 'faq.title': 'Frequently Asked Questions',
+    'faq.q1': 'Which areas do you serve?', 'faq.a1': 'We serve Serik center as well as Belek, Kadriye, Boğazkent and nearby areas. For industrial work we operate across Antalya.',
+    'faq.q2': 'Is the inspection free?', 'faq.a2': 'Inspection is free within Serik. We see the job on site and give you a clear price.',
+    'faq.q3': 'Do you come out for emergency leaks and burst pipes?', 'faq.a3': 'Yes. For emergencies like burst pipes and water leaks, call us and we will be there as soon as possible. In the meantime, we recommend shutting off the main valve.',
+    'faq.q4': 'What services do you offer industrial businesses?', 'faq.a4': 'HDPE pipe electrofusion welding, corrugated pipeline installation, sewage infrastructure, boiler room heat exchanger maintenance and pipeline repairs.',
+    'faq.q5': 'Do you supply the materials?', 'faq.a5': 'We can supply quality materials, or install products you have bought yourself — your choice.',
+    'contact.tag': 'CONTACT', 'contact.title': 'Get in Touch', 'contact.phone': 'Phone', 'contact.waText': 'Send a message', 'contact.addr': 'Address',
+    'contact.hours': 'Working Hours', 'contact.hoursText': 'Every day · Call us for emergencies',
+    'footer.about': 'Water supply, drainage and infrastructure plumbing for homes, businesses and industrial sites in Serik.',
+    'footer.quick': 'Quick Links',
+    'footer.s1': 'Water Supply', 'footer.s2': 'Drainage', 'footer.s3': 'HDPE Welding', 'footer.s4': 'Corrugated Lines', 'footer.s5': 'Heat Exchanger Service',
+    'footer.copy': 'All rights reserved.',
+    'wa.default': 'Hello, I would like information about your plumbing services.',
+    'wa.service': 'Hello, I would like information about this service: '
+  },
+  ru: {
+    'meta.title': 'Hira Tesisat | Сантехник в Серике — водопровод, канализация, сварка ПНД',
+    'meta.desc': 'Hira Tesisat — сантехник в Серике (Анталья). Водопровод и канализация, установка смесителей, раковин и унитазов, электромуфтовая сварка ПНД труб, гофрированные трубопроводы, обслуживание теплообменников в котельных. +90 555 013 97 18',
+    'top.addr': 'Центр, Серик / Анталья',
+    'top.emergency': 'В экстренных случаях звоните в любое время',
+    'logo.sub': 'САНТЕХНИК В СЕРИКЕ',
+    'nav.home': 'Главная', 'nav.about': 'О нас', 'nav.services': 'Услуги', 'nav.faq': 'Вопросы', 'nav.contact': 'Контакты', 'nav.call': 'Позвонить',
+    'hero1.tag': 'Серик / Анталья',
+    'hero1.title': 'Надёжная <em>сантехника</em> в Серике',
+    'hero1.text': 'Монтаж водопровода и канализации, установка смесителей, раковин и унитазов, любой ремонт. Быстро, аккуратно и с гарантией.',
+    'hero.btnServices': 'Наши услуги',
+    'hero2.tag': 'Промышленная сантехника',
+    'hero2.title': '<em>ПНД</em> трубы и инфраструктура для крупных предприятий',
+    'hero2.text': 'Электромуфтовая сварка ПНД труб, прокладка гофрированных трубопроводов, канализационная инфраструктура и обслуживание теплообменников в котельных.',
+    'btn.callNow': 'Позвонить',
+    'hero2.btnInd': 'Промышленные услуги',
+    'strip.callT': 'Звоните сейчас', 'strip.fastT': 'Быстрый выезд', 'strip.fastD': 'Быстро приезжаем по всему Серику', 'strip.addrT': 'Адрес',
+    'about.badge': 'Оценка клиентов в Google',
+    'about.tag': 'О НАС',
+    'about.title': 'От квартиры до завода — сантехника любого масштаба',
+    'about.text': 'Hira Tesisat выполняет сантехнические работы для жилых домов, бизнеса и промышленных объектов в Серике и окрестностях. От протекающего крана до ПНД магистралей крупных предприятий — каждую работу делаем одинаково тщательно, чисто и в срок.',
+    'about.c1': 'Чистая и аккуратная работа', 'about.c2': 'Доступные цены', 'about.c3': 'Качественные материалы', 'about.c4': 'Срочный выезд', 'about.c5': 'Жилые и промышленные объекты', 'about.c6': 'Бесплатный осмотр',
+    'srv.tag': 'НАШИ УСЛУГИ', 'srv.title': 'Что мы делаем',
+    'srv.text': 'От квартир и магазинов до крупных промышленных объектов — решаем любые задачи по сантехнике.',
+    'tab.all': 'Все', 'tab.home': 'Дом и бизнес', 'tab.ind': 'Промышленность',
+    'card.more': 'Узнать подробнее',
+    's1.t': 'Водопровод', 's1.d': 'Монтаж водопровода в новостройках и при ремонте, замена труб и устранение протечек.',
+    's2.t': 'Канализация', 's2.d': 'Прокладка канализации, замена сливных труб, надёжное устранение засоров и запахов.',
+    's3.t': 'Смесители и раковины', 's3.d': 'Установка и замена смесителей для кухни и ванной, раковин, моек и душевых комплектов.',
+    's4.t': 'Унитазы и писсуары', 's4.d': 'Установка унитазов, инсталляций и писсуаров; ремонт протекающей и неисправной сантехники.',
+    's5.t': 'Ремонт и реконструкция', 's5.d': 'Полная замена сантехники при ремонте ванной и кухни, любой ремонт.',
+    's6.t': 'Электромуфтовая сварка ПНД', 's6.d': 'Герметичное соединение ПНД трубопроводов электромуфтовой сваркой на промышленных объектах.',
+    's7.t': 'Гофрированные трубопроводы', 's7.d': 'Прокладка ливневой и сточной канализации из гофрированных труб для предприятий и промзон.',
+    's8.t': 'Канализационная инфраструктура', 's8.d': 'Устройство канализационных сетей для объектов и предприятий, подключения и колодцы.',
+    's9.t': 'Котельные и теплообменники', 's9.d': 'Обслуживание и чистка теплообменников в котельных, устранение прорывов и любых неисправностей.',
+    'why.tag': 'ПОЧЕМУ HIRA TESISAT?', 'why.title': 'Делаем на совесть',
+    'why.w1t': 'Быстрый выезд', 'why.w1d': 'При протечке или прорыве трубы приезжаем без промедления.',
+    'why.w2t': 'Гарантия на работу', 'why.w2d': 'Мы отвечаем за каждую выполненную работу.',
+    'why.w3t': 'Честные цены', 'why.w3d': 'Точная цена до начала работ, без скрытых расходов.',
+    'why.w4t': 'Промышленный опыт', 'why.w4d': 'Опыт сварки ПНД, гофрированных сетей и работ в котельных.',
+    'cta.title': 'Проблемы с сантехникой?',
+    'cta.text': 'Позвоните нам или отправьте фото в WhatsApp — мы быстро ответим.',
+    'reg.tag': 'ЗОНА ОБСЛУЖИВАНИЯ', 'reg.title': 'Работаем в Серике и окрестностях',
+    'reg.r1': 'Центр Серика', 'reg.r2': 'Белек', 'reg.r3': 'Кадрие', 'reg.r4': 'Богазкент', 'reg.r5': 'Гебиз', 'reg.r6': 'Аксу', 'reg.r7': 'Анталья и окрестности',
+    'faq.tag': 'ВОПРОСЫ', 'faq.title': 'Частые вопросы',
+    'faq.q1': 'В каких районах вы работаете?', 'faq.a1': 'Мы работаем в центре Серика, а также в Белеке, Кадрие, Богазкенте и окрестностях. Промышленные заказы выполняем по всей Анталье.',
+    'faq.q2': 'Осмотр платный?', 'faq.a2': 'В пределах Серика осмотр бесплатный. Мы смотрим объект на месте и называем точную цену.',
+    'faq.q3': 'Приезжаете ли вы срочно при протечке или прорыве трубы?', 'faq.a3': 'Да. В экстренных случаях, например при прорыве трубы или протечке, звоните — приедем как можно скорее. А пока рекомендуем перекрыть главный вентиль.',
+    'faq.q4': 'Какие услуги вы предлагаете предприятиям?', 'faq.a4': 'Электромуфтовая сварка ПНД труб, прокладка гофрированных трубопроводов, канализационная инфраструктура, обслуживание теплообменников в котельных и ремонт трубопроводов.',
+    'faq.q5': 'Вы привозите материалы сами?', 'faq.a5': 'Можем сами подобрать качественные материалы или установить то, что вы купили, — как вам удобно.',
+    'contact.tag': 'КОНТАКТЫ', 'contact.title': 'Свяжитесь с нами', 'contact.phone': 'Телефон', 'contact.waText': 'Написать сообщение', 'contact.addr': 'Адрес',
+    'contact.hours': 'Время работы', 'contact.hoursText': 'Ежедневно · В экстренных случаях звоните',
+    'footer.about': 'Водопровод, канализация и инженерные сети для домов, бизнеса и промышленных объектов в Серике.',
+    'footer.quick': 'Быстрые ссылки',
+    'footer.s1': 'Водопровод', 'footer.s2': 'Канализация', 'footer.s3': 'Сварка ПНД', 'footer.s4': 'Гофрированные трубы', 'footer.s5': 'Обслуживание теплообменников',
+    'footer.copy': 'Все права защищены.',
+    'wa.default': 'Здравствуйте, хочу узнать о ваших сантехнических услугах.',
+    'wa.service': 'Здравствуйте, хочу узнать об услуге: '
+  }
+};
+
+const SUPPORTED_LANGS = Object.keys(translations);
+let currentLang = 'tr';
+let currentFilter = 'all';
+
+function t(key) {
+  return translations[currentLang][key] ?? translations.tr[key] ?? key;
+}
+
+function waUrl(message) {
+  return `https://wa.me/${PHONE_WA}?text=${encodeURIComponent(message)}`;
+}
+
+function renderServices() {
+  const grid = document.getElementById('servicesGrid');
+  grid.innerHTML = SERVICES.map(s => `
+    <div class="card visible ${s.cat === 'ind' ? 'ind' : ''} ${currentFilter !== 'all' && currentFilter !== s.cat ? 'hide' : ''}" data-cat="${s.cat}">
+      <div class="card-icon"><svg><use href="#${s.icon}"/></svg></div>
+      <h3>${t(s.key + '.t')}</h3>
+      <p>${t(s.key + '.d')}</p>
+      <a href="${waUrl(t('wa.service') + t(s.key + '.t'))}" target="_blank" rel="noopener">${t('card.more')} <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+    </div>`).join('');
+}
+
+function renderFaq() {
+  const list = document.getElementById('faqList');
+  let html = '';
+  for (let i = 1; i <= FAQ_COUNT; i++) {
+    html += `
+      <div class="faq-item visible">
+        <button class="faq-q">${t('faq.q' + i)}<span class="plus">+</span></button>
+        <div class="faq-a"><p>${t('faq.a' + i)}</p></div>
+      </div>`;
+  }
+  list.innerHTML = html;
+  list.querySelectorAll('.faq-item').forEach(item => {
+    const answer = item.querySelector('.faq-a');
+    item.querySelector('.faq-q').addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      list.querySelectorAll('.faq-item').forEach(other => {
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+}
+
+function setLanguage(lang) {
+  if (!SUPPORTED_LANGS.includes(lang)) lang = 'tr';
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  document.title = t('meta.title');
+  document.querySelector('meta[name="description"]').setAttribute('content', t('meta.desc'));
+
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); });
+  document.querySelectorAll('.wa-link').forEach(el => { el.href = waUrl(t('wa.default')); });
+  document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+
+  renderServices();
+  renderFaq();
+
+  try { localStorage.setItem('lang', lang); } catch (e) {}
+  const url = new URL(location.href);
+  url.searchParams.set('lang', lang);
+  history.replaceState(null, '', url);
+}
+
+function detectLanguage() {
+  const fromUrl = new URLSearchParams(location.search).get('lang');
+  if (SUPPORTED_LANGS.includes(fromUrl)) return fromUrl;
+  try {
+    const saved = localStorage.getItem('lang');
+    if (SUPPORTED_LANGS.includes(saved)) return saved;
+  } catch (e) {}
+  const browser = (navigator.language || 'tr').slice(0, 2).toLowerCase();
+  return SUPPORTED_LANGS.includes(browser) ? browser : 'tr';
+}
+
+document.querySelectorAll('.lang-switch button').forEach(btn =>
+  btn.addEventListener('click', () => setLanguage(btn.dataset.lang))
+);
+
 // Mobile menu
 const menuToggle = document.getElementById('menuToggle');
 const nav = document.getElementById('nav');
@@ -616,37 +840,17 @@ dots.forEach((dot, i) => dot.addEventListener('click', () => {
 startSlider();
 
 // Service filter
-const tabs = document.querySelectorAll('.tab');
-const cards = document.querySelectorAll('#servicesGrid .card');
 function filterServices(filter) {
-  tabs.forEach(t => t.classList.toggle('active', t.dataset.filter === filter));
-  cards.forEach(card => {
-    const visible = filter === 'all' || card.dataset.cat === filter;
-    card.classList.toggle('hide', !visible);
-    if (visible) card.classList.add('visible');
+  currentFilter = filter;
+  document.querySelectorAll('.tab').forEach(tab => tab.classList.toggle('active', tab.dataset.filter === filter));
+  document.querySelectorAll('#servicesGrid .card').forEach(card => {
+    card.classList.toggle('hide', filter !== 'all' && card.dataset.cat !== filter);
   });
 }
-tabs.forEach(tab => tab.addEventListener('click', () => filterServices(tab.dataset.filter)));
+document.querySelectorAll('.tab').forEach(tab => tab.addEventListener('click', () => filterServices(tab.dataset.filter)));
 document.querySelectorAll('a[data-filter]').forEach(link =>
   link.addEventListener('click', () => filterServices(link.dataset.filter))
 );
-
-// FAQ accordion
-document.querySelectorAll('.faq-item').forEach(item => {
-  const question = item.querySelector('.faq-q');
-  const answer = item.querySelector('.faq-a');
-  question.addEventListener('click', () => {
-    const isOpen = item.classList.contains('open');
-    document.querySelectorAll('.faq-item').forEach(other => {
-      other.classList.remove('open');
-      other.querySelector('.faq-a').style.maxHeight = null;
-    });
-    if (!isOpen) {
-      item.classList.add('open');
-      answer.style.maxHeight = answer.scrollHeight + 'px';
-    }
-  });
-});
 
 // Scroll reveal
 const observer = new IntersectionObserver(entries => {
@@ -665,6 +869,7 @@ window.addEventListener('scroll', () => toTop.classList.toggle('show', window.sc
 toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
 document.getElementById('year').textContent = new Date().getFullYear();
+setLanguage(detectLanguage());
 </script>
 </body>
 </html>
